@@ -1,7 +1,7 @@
 import React, { useContext } from 'react'
 import { motion } from "motion/react"
 import { assets } from '../assets/assets'
-import { AppContext } from '../context/AppContext.jsx'
+import { AppContext } from '../context/appContext.jsx'
 import { useNavigate } from 'react-router-dom'
 
 const Header = () => {
