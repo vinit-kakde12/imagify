@@ -9,7 +9,7 @@ import BuyCredit from './pages/BuyCredit'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import Login from './components/Login'
-import { AppContext } from './context/AppContext.jsx'
+import { AppContext } from './context/appContext.jsx'
 
 const App = () => {
   const {showLogin}= useContext(AppContext)
