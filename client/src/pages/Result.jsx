@@ -1,7 +1,7 @@
 import React, {useContext, useState} from 'react'
 import {motion} from 'framer-motion' 
 import{ assets } from '../assets/assets'
-import { AppContext } from '../context/AppContext.jsx'
+import { AppContext } from '../context/appContext.jsx'
 
 const Result = () => {
   const [image, setImage] = useState(assets.sample_img_1)
