@@ -2,7 +2,7 @@ import React, {useContext, useEffect, useState} from 'react'
 import axios from 'axios'
 import { motion } from 'framer-motion';
 import { assets } from '../assets/assets'
-import { AppContext } from '../context/AppContext.jsx';
+import { AppContext } from '../context/appContext.jsx';
 import { toast } from 'react-toastify';
 
 const Login = () => {
